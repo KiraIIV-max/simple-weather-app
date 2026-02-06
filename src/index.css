@@ -1,0 +1,4 @@
+@import "tailwindcss";
+body{
+    @apply mt-15  bg-blue-200 
+}
